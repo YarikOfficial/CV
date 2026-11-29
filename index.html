@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV - Ярослав Рогов</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a class="name" href="#top">CV</a>
+    <nav>
+      <a href="#about">Обо мне</a>
+      <a href="#projects">Проекты</a>
+      <a href="#education">Образование</a>
+      <a href="#skills">Навыки</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="intro">
+      <p class="muted">Студент ИИР НГУ 2 курс</p>
+      <h1>Ярослав Рогов</h1>
+      <p class="summary">Студент ИИР НГУ с широким и глубоким интересом и познаниями в различных направлениях информационных технологий и компьютерных систем.</p>
+      <p><a href="mailto:yor.rogov@ya.ru">yor.rogov@ya.ru</a> · <a href="https://github.com/YarikOfficial">GitHub</a> · Telegram: @yar_rog</p> 
+    </section>
+
+    <section id="info">
+      <h2>Что здесь?</h2>
+      <p>Здесь информация о моих основных проектах и обо мне. В основном проекты располагаются на GitHub, где можно почитать про них подробнее.</p>
+    </section>
+    <section id="about">
+      <h2>Обо мне</h2>
+      <p>Я люблю добираться до сути вещей, до их самых основ. Нет ничего лучше, чем глубокое понимание того, что ты делаешь.</p>
+      <p>Логично, что я предпочитаю низкоуровневые языки программирования, где каждую строчку можно даже в голове представить как код ассемблера, где понимаешь как каждая функция работает с ОС и syscall-ами. И даже если пишешь свою ОС, то сам контролируешь каждую её часть.</p>
+      <p>Ценю правильность архитектуры проекта. Всё должно быть на своих местах, каждый модуль должен отвечать за свою задачу, код должен быть понятным, API удобным. И хотя часто приходится идти на компромиссы, к идеалу тем не менее всегда стоит стремится.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Мои проекты</h2>
+      <article>
+        <div class="item-heading"><h3>Kamille</h3><span>[2026]</span></div>
+        <p>Шахматный движок написанный в качестве хобби. Находится в активной разработке.</p> 
+        <p>Проект имеет сильный упор на оптимизацию, так как сила игры шахматного движка полностью зависит от эффективности алгоритмов поиска, упорядочивания ходов, оценки позиции и представления доски.</p>
+        <p>Реализует традиционный minimax поиск, итеративное углубление и Alpha-Beta отсечение. А так же длинный ряд других оптимизаций, эвристик и улучшений поиска таких как Null-Move Pruning, Transposition Table, Quiescence Search и т.д. И еще более длинный ряд запланирован. Оба списка можно увидеть в репозитории.</p>
+        <p>Конечная цель проекта - достичь уровня игры гроссмейстера (или выше) и принять участие в турнире шахматных движков</p>
+        <p class="muted">C, CMake</p>
+        <p><a href="https://github.com/YarikOfficial/Kamille">Ссылка ↗</a></p>
+      </article>
+      <article>
+        <div class="item-heading"><h3>Kengine</h3><span>[2026]</span></div>
+        <p>Графический 2Д движок разрабатываемый для реализации дальнейших моих хобби-проектов. Упор сделан на удобство использования и автоматизацию работы с графическим pipeline-ом. Этот проект хороший пример реализации взаимодействия множества различных подсистем объединенных в единую среду разработки вокруг единого ядра.</p>
+        <p class="muted">C, CMake, ImGui, CImGui, Tracy, GLFW, OpenGL, GLAD, STB</p>
+        <p><a href="https://github.com/YarikOfficial/krozj_engine">Репозиторий ↗</a></p>
+      </article>
+      <article>
+        <div class="item-heading"><h3>CDM OS</h3><span>[2026]</span></div>
+        <p>Операционная система для учебного процессора CdM-16. Была разработана как проект в рамках курса Цифровых Платформ и получила высокие оценки. Репозиторий содержит подробную документацию, схемы, карту памяти и исходный код ОС.</p>
+        <p class="muted">Logisim, CdM-16 Assembly</p>
+        <p><a href="https://github.com/YarikOfficial/cdm-os">Репозиторий ↗</a></p>
+      </article>
+      <article>
+        <div class="item-heading"><h3>Lox</h3><span>[2026]</span></div>
+        <p>[Briefly describe the project and its result.]</p>
+        <p class="muted">C++, CMake</p>
+        <p><a href="https://github.com/YarikOfficial/lox">Репозиторий ↗</a></p>
+      </article>
+      </article>
+        <div class="item-heading"><h3>Дипломный проект</h3><span>[2025]</span></div>
+        <p>[Briefly describe the project and its result.]</p>
+        <p>Ссылка на дипломный проект</p>
+        <p class="muted"></p>
+        <p><a href="https://github.com/YarikOfficial/Sensitive-Photographer">Репозиторий ↗</a></p>
+      </article>
+        <div class="item-heading"><h3>Дрон</h3><span>[2025]</span></div>
+        <p>[Briefly describe the project and its result.]</p>
+        <p class="muted">Сборка, пайка, 3Д-Печать, XXX</p>
+      </article>
+      <article>
+        <div class="item-heading"><h3>Yarik Dactyl Manuform</h3><span>[2024-2025]</span></div>
+        <p>Ортолинейная эргономичная split concave клавиатура. И может еще пару титулов забыл.</p> 
+        <p>Проект основанный на Dactyl Manuform, но с небольшими модификациями корпуса для совместимости с доступными материалами, а так же добавленной подсветкой клавиш с десятком разных режимов и измененными параметрами генерации.</p>
+        <p>Сделал сначала для себя, с целью минимизации потенциальных травм рук при печати. И красиво покрасил в винтажном стиле. Проект потребовал ручной пайки схемы соединения клавиш с помощью проводов, т.к. форма сложная корпуса не позволяла использовать традиционные платы. Для поддержки светодиодной ленты пришлось создать собственную модификацию QMK конфигурации на языке Си.</p>
+        <p>Вторую клавиатуру той же модели делал на заказ.</p>
+        <p>Третью клавиатуру делал снова для себя для устранения ошибок прошлой версии (в частности слишком высокого корпуса), а так же для добавления дополнительного ряда клавиш.</p>
+        <p class="muted">C, сборка, пайка, QMK, STM32 Bluepill, Arduino Pro Micro, 3д-Печать, Vial, Via, Dactyl Manuform 4x6 5x6</p>
+      </article>
+      </article>
+        <div class="item-heading"><h3>Домашний сервер</h3><span>[2024]</span></div>
+        <p>Для сохранения огромной террабайтной семейной галереи с фотографиями и видео датируемых с начала 20 века был сделан домашний сервер работающий 24/7 и доступный со всех устройств в домашней сети через smb протокол.</p>
+        <p>Были произведены определение компонентов и сборка самого сервера. Главными требованиями были компакность, тишина, производительность. Важной деталью стало реализация RAID 5 массива из 3 террабайтных HDD дисков, позволяющих сохранять данные даже при отказе отказе или частичной порче одного из дисков.</p>
+        <p>Так же сервер стал полезной площадкой для тестирования и виртуализации.</p>
+        <p class="muted">Proxmox, Linux, RAID 5</p>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Образование</h2>
+      <article>
+        <div class="item-heading"><h3>Техник по компьютерным системам</h3><span>[2025–Текущий Момент]</span></div>
+        <p>Новосибирский Государственный Университет</p>
+        <p>Институт Интеллектуальной Робототехники. Мехатроника и Робототехника</p>
+      </article>
+      <article>
+        <div class="item-heading"><h3>Техник по компьютерным системам</h3><span>[2021–2025]</span></div>
+        <p>Высший Колледж Информатики НГУ, Новосибирск</p>
+        <p>Компьютерные системы и комплексы</p>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Навыки</h2>
+      <p><strong>Мягкие Навыки:</strong> Ответственность, Внимательность к Деталям, Кооперативность, Организованность, Самостоятельность</p>
+      <p><strong>Языки Программирования:</strong> C (Отлично), Python (Хорошо), C++ (Средне), ARM ASM (Средне)</p>
+      <p><strong>Разработка:</strong> VSCode, CMake, make, gdb, GCC, Google Test</p>
+      <p><strong>Контроль над проектом:</strong> Git, GitHub, Docker</p>
+      <p><strong>Embedded Разработка:</strong> STM32F4, STM32F1, Arduino Uno, Arduino Nano, Keil µVision, Arduino IDE, STM32CubeMX</p>
+      <p><strong>Разное:</strong> Linux, Bash, SSH, DipTrace, Doxygen, LaTeX, Markdown, PostgreSQL, Proxmox, Logisim, Vim, QMK, Компас 3Д</p>
+    </section>
+
+    <section id="contact">
+      <h2>Контакты</h2>
+      <p>Email: <a href="mailto:yor.rogov@ya.ru">yor.rogov@ya.ru</a></p>
+      <p>GitHub: <a href="https://github.com/YarikOfficial">YarikOfficial</a></p>
+      <p>Telegram: @yar_rog</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Ярослав Рогов</footer>
+</body>
+</html>

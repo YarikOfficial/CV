@@ -1,0 +1,144 @@
+/* Simple, minimal portfolio. Edit the content in index.html. */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+  color: #222;
+  background: #fff;
+  font: 16px/1.65 Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: #2457a6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 28px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.name {
+  color: #222;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.intro {
+  padding: 75px 0 55px;
+}
+
+h1 {
+  margin: 8px 0 16px;
+  font-size: clamp(32px, 6vw, 46px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+}
+
+h2 {
+  margin: 0 0 20px;
+  font-size: 22px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.summary {
+  max-width: 580px;
+  font-size: 18px;
+}
+
+.muted,
+.item-heading span {
+  color: #777;
+  font-size: 14px;
+}
+
+section:not(.intro) {
+  padding: 32px 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+article {
+  margin: 0 0 28px;
+}
+
+article:last-child {
+  margin-bottom: 0;
+}
+
+.item-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+p {
+  margin: 8px 0;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+footer {
+  padding: 25px 0 40px;
+  border-top: 1px solid #e5e5e5;
+  color: #777;
+  font-size: 13px;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 0 18px;
+  }
+
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    gap: 14px;
+  }
+
+  .intro {
+    padding: 55px 0 40px;
+  }
+
+  .item-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2px;
+  }
+}
