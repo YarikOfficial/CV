@@ -20,12 +20,12 @@
 
   <main id="top">
     <section class="intro">
-      <p class="muted">Студент ИИР НГУ 2 курс</p>
-      <h1>Ярослав Рогов</h1>
       <div class="me">
         <div>
-        <p class="summary">Студент ИИР НГУ с глубоким интересом и познаниями в различных направлениях информационных технологий и компьютерных систем.</p>
-        <p><a href="mailto:yor.rogov@ya.ru">yor.rogov@ya.ru</a> · <a href="https://github.com/YarikOfficial">GitHub</a> · Telegram: @yar_rog</p> 
+          <p class="muted">Студент ИИР НГУ 2 курс</p>
+          <h1>Ярослав Рогов</h1>
+          <p class="summary">Студент ИИР НГУ с глубоким интересом и познаниями в различных направлениях информационных технологий и компьютерных систем.</p>
+          <p><a href="mailto:yor.rogov@ya.ru">yor.rogov@ya.ru</a> · <a href="https://github.com/YarikOfficial">GitHub</a> · Telegram: @yar_rog</p> 
         </div>
         <img src="images/portfolio/me.png" alt="Я">
       </div>
@@ -90,6 +90,38 @@
           </div>
         </div>
         <p class="desc">Kengine</p>
+      </article>
+
+      <article>
+        <div class="item-heading"><h3>CPU Software RayTracer</h3><span>[2026]</span></h3></div>
+        <p>Рейтрейсер сделанный в рамках курса ООП. Самое сложное и опциональное задание в курсе.</p>
+        <p>Реализация такого проекта требует понимания математики и физики, а так же правильной организации проекта, так как требует взаимодействия ряда независимых систем.</p>
+        <p>Рейтрейсер поддерживает параметризованный объекты, такие как шар и треугольник, а так же загрузку произвольных моделей в формате OBJ.</p>
+        <p>Работа выполняется многопоточно, т.е. каждый поток получает свою часть изображения и работает над ней независимо.</p>
+        <p>Алгоритм работы потока выглядит так:</p>
+        <ol>
+          <li>Генерация лучей для каждого пикселя (это луч, идущий из центра камеры в точку проекции плоскости окна в пространстве).</li>
+          <li>Вызов функции <code>trace</code> для каждого луча.</li>
+          <li>При столкновении выполняется рекурсивный вызов <code>trace</code> для расчёта преломления и отражения луча.</li>
+          <li>При достижении глубины рекурсии или при отсутствии пересечений <code>trace</code> возвращает цвет, полученный из свойств материалов объектов, в которые попал луч.</li>
+        </ol>
+        <p class="muted">C++, SDL3, Tracy, Multithreading, CMake</p>
+        <p><a href="https://github.com/YarikOfficial/SoftwareRaytracer">Репозиторий ↗</a></p>
+        <div class="gallery">
+          <div class="gallery-image">
+            <img src="images/portfolio/ray1.png" alt="Тестовая сцена">
+          </div>
+          <div class="gallery-image">
+            <img src="images/portfolio/ray2.png" alt="Тестовая сцена">
+          </div>
+          <div class="gallery-image">
+            <img src="images/portfolio/ray3.png" alt="Тестовая сцена">
+          </div>
+          <div class="gallery-image">
+            <img src="images/portfolio/ray4.png" alt="Тестовая сцена">
+          </div>
+        </div>
+        <p class="desc">Software Raytracer</p>
       </article>
 
       <article>
